@@ -1,0 +1,36 @@
+El problema que se pretende abordar es:
+Una empresa quiere controlar sus ventas diarias. Cada día, el empleado ingresa el monto de cada venta
+realizada. El sistema debe sumar todas las ventas del día y, al finalizar la carga, mostrar el total vendido. El
+proceso termina cuando el empleado ingresa el valor 0, que indica que no hay más ventas para cargar. El
+algoritmo debe permitir ingresar varios montos, acumularlos correctamente y mostrar el total final de
+ventas del día.
+
+algoritmo
+1. El empleado ingresa el monto de la venta realizada, cuando el sistema le muestra la salida
+"Ingrese el monto de la venta: "
+2. El sistema suma cada una de las ventas que realiza el local en el dia, mostrando el mensaje 
+"La ventas acumuladas del dia son: Mostrar el monto acumulado de ventas"
+3. Al finalizar el dia, el empleado debe ingresar el numero cero, como monto de venta, y el sistema 
+automaticamente mostrara el mensaje "El total de ventas del dia fue: Mostrar el total acumulado del dia"
+
+Pseudocodigo
+Inicio del programa 
+        //Paso 1: 
+        Definir la variable venta_realizada como numero
+        Definir la variable ventas_acumuladas como numero
+        Mostrar el mensaje "Ingrese el monto de la venta: "
+        Leer la entrada venta_realizada 
+
+        //Paso 2:
+        Mientras venta_realizada sea distinto de cero hacer:
+        venta_acumuladas + venta_realizada = venta_acumuladas
+        Luego mostrar:
+        "La ventas acumuladas diarias son: ventas_acumuladas "
+        Leer venta_realizada
+
+        //Paso 3
+        Si venta_realizada es igual a cero el sistema debe mostrar:
+        "Las ventas totales del dia son: ventas_acumuladas "
+Fin del sistema 
+
+
